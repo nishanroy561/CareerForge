@@ -1,4 +1,4 @@
-# 🚀 Job-app
+# 🚀 CareerForge
 
 This prototype is a **dynamic job & internship aggregator** that fetches openings from multiple sources (LinkedIn, job boards, ATS systems) and displays them in a modern React frontend.
 
